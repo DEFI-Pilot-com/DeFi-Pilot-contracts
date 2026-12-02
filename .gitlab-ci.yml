@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: BUSL-1.1
+# The Docker image that will be used to build your app
+image: alpine:3.22
+pages:
+  stage: deploy
+  script:
+    - echo DeployStatic
+  artifacts:
+    paths:
+      - public
+  publish: public
+  rules:
+    - if: $CI_COMMIT_BRANCH == "master"
+  environment: production
+  tags:
+  - docker

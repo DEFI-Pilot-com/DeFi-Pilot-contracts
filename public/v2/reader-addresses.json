@@ -1,0 +1,84 @@
+{
+  "arbitrum": {
+    "chainId": 42161,
+    "morphoEarnLibrary": "0xb7E58b8cC7C2ba9A3BF78C9E92a6Bc042946DA35",
+    "morphoMarketLibrary": "0x221fD61fD4fcf846a1aA528e2Cd07C25Ad1D5F9a",
+    "eulerEarnLibrary": "0xbd594c291ce9c8822e5291dbabda3712e6e78dee",
+    "eulerLendLibrary": "0x4ec52a9cd92f22f0fbfdeec20b83264b5b274b7b",
+    "curveLibrary": "0x90be712dc7c4163dab8264fd21d424767b839e94",
+    "prodReader1": "0xC514daa17377E293C20DEd534B7B7bCdEd3C929b",
+    "prodReader1BytecodeHash": "0x156be920e6875667809ddd502762888716b35070b1a4659e65ff0490cffa96e4",
+    "prodReader2": "0xAA6461d97d84373c8408309533B9966eEcd0C3BF",
+    "prodReader2BytecodeHash": "0x6516014534aa0eb42b48ca86c8020f3df84b4ad4e98dd9ed1bc1b897c9871333"
+  },
+  "optimism": {
+    "chainId": 10,
+    "morphoEarnLibrary": "0x8cc105ed8430913eae56ee1b7f3ca1b75fddbd42",
+    "morphoMarketLibrary": "0x6a4a2de708fee93aec1642cdebac4ce8a6a8580d",
+    "eulerEarnLibrary": "0x4d49e2c9439db4def08c3d72f05ead21f29a91f8",
+    "eulerLendLibrary": "0xebff89aa89368d4d6b2935f89463915645ea2bb7",
+    "curveLibrary": "0xD61A613efb4Ba5F90E9d332D6D1554Ca43AeE21b",
+    "prodReader1": "0xEB0C57c116E5f0feccd5849D47bB3Fe6348f059d",
+    "prodReader1BytecodeHash": "0x156be920e6875667809ddd502762888716b35070b1a4659e65ff0490cffa96e4",
+    "prodReader2": "0x9BF59cB3bAaF9f99b42932Cdc80e888747F07d66",
+    "prodReader2BytecodeHash": "0x7948b400572a982916bb9626d3632ce3dad337d1ac51a4721bc8aea28c7093a0"
+  },
+  "base": {
+    "chainId": 8453,
+    "morphoEarnLibrary": "0x0f29e896865a453ed1e4f8e1580ccf998847defb",
+    "morphoMarketLibrary": "0x42c3dcb485063c3c993f1511c67c2ea128a00e74",
+    "eulerEarnLibrary": "0x56b3664b8b7c1e9b2cdb533842ae1432fe1df6d1",
+    "eulerLendLibrary": "0x0bf3cd48db4ea3ae2b0229b6c72f07a0e82cae03",
+    "curveLibrary": "0x0Db81AAB8510Ad1e0CD0EAdF4354051Ee7417724",
+    "prodReader1": "0xA0439f54C9DBFa45335130a27C14157C523e4948",
+    "prodReader1BytecodeHash": "0x156be920e6875667809ddd502762888716b35070b1a4659e65ff0490cffa96e4",
+    "prodReader2": "0xc4c2B3BfA4FFB07C83460B552DA109FD052b3D9b",
+    "prodReader2BytecodeHash": "0x7948b400572a982916bb9626d3632ce3dad337d1ac51a4721bc8aea28c7093a0"
+  },
+  "polygon": {
+    "chainId": 137,
+    "morphoEarnLibrary": "0xe9575f66590820b511a2b054acb157ef21755fad",
+    "morphoMarketLibrary": "0xda6a90a835583c3a7d5d326faf0d235414154795",
+    "eulerEarnLibrary": "0xb4540fcb2954c3f48cd32636ed9f9d154c4e3c36",
+    "eulerLendLibrary": "0x2d7d84d989e55a1708e528e58f03952b3860ab59",
+    "curveLibrary": "0x983ee85ffdDbC392CDdC6E3eB7be3d14FeC42d68",
+    "prodReader1": "0x6539b02706145fd1667EEE8B5E8BcCAF6A3444B0",
+    "prodReader1BytecodeHash": "0x156be920e6875667809ddd502762888716b35070b1a4659e65ff0490cffa96e4",
+    "prodReader2": "0xBA292C7DD124647dd4F90Bc57E36C6aD32D05150",
+    "prodReader2BytecodeHash": "0x7948b400572a982916bb9626d3632ce3dad337d1ac51a4721bc8aea28c7093a0"
+  },
+  "ethereum": {
+    "chainId": 1,
+    "morphoEarnLibrary": "0x1Cb7BDF773C3171De1182965031ba22c4FC4934A",
+    "morphoMarketLibrary": "0x1554544E29f6d44d6aDDABBda52a3192Fc852d47",
+    "eulerEarnLibrary": "0x07D09aBc41386A19251807545c88F5D995231636",
+    "eulerLendLibrary": "0x1D9fd504be23EF7A83F0dFfef832A27f4E5Ca3f5",
+    "prodReader1": "0x976d23F945a5d647d78B26921d5E800a8806cC5B",
+    "prodReader1BytecodeHash": "0x347a8e1801487e8e7f62df3d174f2aa7efef9fd6b9a829d478994772a00a3570",
+    "prodReader2": "0xeE9C3e8104F6a57077341cF55516a015A615806F",
+    "prodReader2BytecodeHash": "0x1a3b356b5575d1245d581a0c366b922eb1fa449088c2f2ec5eecdc8fb7d48396",
+    "curveLibrary": "0x9dEa0Ef402949142FDa2230Ef88c5cAB1544a988"
+  },
+  "bsc": {
+    "chainId": 56,
+    "morphoEarnLibrary": "0x2419477186872d4b7657b368380e56bde4db4d4d",
+    "morphoMarketLibrary": "0x9f15481d987cd2637448edb1e1cd2f6567be502d",
+    "eulerEarnLibrary": "0x9A9DA4F8e7f17A4d999842DFfb758cc670Ca6224",
+    "eulerLendLibrary": "0xf41672B6eC125cC45Ac02420aceC73a9faf8a656",
+    "curveLibrary": "0xB46024efA6EcD436a6dc6B38f360b9fBE6C1b47C",
+    "prodReader1": "0x909697E7D645877bADd28D6252209232C690298f",
+    "prodReader1BytecodeHash": "0x156be920e6875667809ddd502762888716b35070b1a4659e65ff0490cffa96e4"
+  },
+  "robinhood": {
+    "chainId": 4663,
+    "morphoEarnLibrary": "0x7b47aac81b7ee134a1154ec6311cb128dc332012",
+    "morphoMarketLibrary": "0x5a740b0a92d7c5c0666d9f9f95fcb8895d0eb9a6",
+    "eulerEarnLibrary": "0xacf3ca28aae8285c247b258fadbc4665b781d10f",
+    "eulerLendLibrary": "0x09b2c372e0b4a487c4222df1815b3f13df5ab804",
+    "prodReader1": "0x440968b06744772962694e6Bf1C768349c151701",
+    "prodReader1BytecodeHash": "0x156be920e6875667809ddd502762888716b35070b1a4659e65ff0490cffa96e4",
+    "prodReader2": "0x346D8e0bade6aDb55603F84E6f0bDc95951A3928",
+    "prodReader2BytecodeHash": "0x7948b400572a982916bb9626d3632ce3dad337d1ac51a4721bc8aea28c7093a0",
+    "curveLibrary": "0xD5917bA98b671Cc788946881950c5A76BDDCea3B"
+  }
+}

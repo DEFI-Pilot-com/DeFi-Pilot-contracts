@@ -1,0 +1,38 @@
+# SPDX-License-Identifier: BUSL-1.1
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+solc = "0.8.30"
+ffi = true
+via_ir = true
+optimizer = true
+optimizer_runs = 10
+fs_permissions = [
+    { access = "read-write", path = "./deployments" },
+    { access = "read", path = "./broadcast" },
+    { access = "read", path = "./public" },
+]
+remappings = [
+    "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+    "@openzeppelin/=lib/openzeppelin-contracts/",
+    "@uniswap/v3-core/=lib/v3-core/",
+    "v4-periphery/=lib/v4-periphery/",
+    "forge-std/=lib/forge-std/src/",
+    "@uniswap/v4-core/=lib/v4-core/",
+    "@uniswap/v4-periphery/=lib/v4-periphery/",
+]
+
+[profile.default.invariant]
+fail_on_revert = true
+
+[etherscan]
+arbitrum = { key = "${ARBISCAN_API_KEY}" }
+
+[profile.production]
+destination = "public/v2"
+artifacts = [
+    "out/ProtectorV2.sol/ProtectorV2.json",
+]
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options

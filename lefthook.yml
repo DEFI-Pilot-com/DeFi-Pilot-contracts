@@ -1,0 +1,29 @@
+# SPDX-License-Identifier: BUSL-1.1
+pre-commit:
+  follow: true
+  piped: true
+  commands:
+    # build:
+    #   priority: 1
+    #   run: make build
+    #   fail_text: "Build failed. Fix compilation errors before committing."
+    # size:
+    #   priority: 2
+    #   run: make check-size
+    #   fail_text: "Contract size limit exceeded. Reduce bytecode size before committing."
+    # # tests:
+    # #   priority: 3
+    # #   run: STOP_ON_TEST_FAILURE=0 make test-rate-limited
+    # #   fail_text: "Tests failed. See output above for failed test files."
+    # deploy-readers:
+    #   priority: 4
+    #   interactive: true
+    #   run: make deploy-readers-if-needed
+    #   fail_text: "Reader redeploy failed. Check Tangem and the network RPC configuration."
+    add-production:
+      priority: 7
+      run: make sync-production
+      fail_text: "Failed to prepare production artifacts."
+      skip:
+        - merge
+        - rebase

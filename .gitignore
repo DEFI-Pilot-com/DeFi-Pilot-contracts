@@ -1,0 +1,55 @@
+# Compiler files
+cache/
+
+# Reports
+aderyn-report.md
+coverage/
+coverage-report.txt
+lcov.info
+report.md
+slither-report.txt
+
+# Build artifacts
+broadcast/
+lib/
+reports/
+remappings.txt
+
+# Node dependencies
+/node_modules/
+/script/tangem/node_modules/
+
+# Out directory
+out/
+
+# Deployments
+deployments/
+
+# Configuration
+scope.txt
+slither.config.json
+test.mk
+
+# IDE and development tools
+.github/
+.vscode/
+.prettierrc*
+.DS_Store
+
+# Docs
+docs/
+
+# Dotenv file
+.env
+
+# AI tools and local context
+CLAUDE.md
+.claude/
+/.agents/
+/.codex/
+/plugins/solidity-skills/
+/AGENTS.md
+/codex-context/
+/codex-context/claude-memory/MEMORY.md
+/journal.md
+/architecture.md

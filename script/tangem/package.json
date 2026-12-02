@@ -1,0 +1,13 @@
+{
+  "name": "protector-tangem",
+  "license": "BUSL-1.1",
+  "private": true,
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "@walletconnect/sign-client": "2.26.0",
+    "qrcode-terminal": "0.12.0",
+    "ws": "8.23.0"
+  }
+}
